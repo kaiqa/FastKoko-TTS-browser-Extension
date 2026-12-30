@@ -1,0 +1,38 @@
+{
+    "manifest_version": 3,
+    "name": "FastKoko TTS Extension",
+    "description": "A browser extension for FastKoko TTS",
+    "version": "1.0",
+    "permissions": [
+        "contextMenus",
+        "notifications",
+        "activeTab",
+        "storage",
+        "scripting"
+    ],
+    "background": {
+        "service_worker": "dist/background.bundle.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "http://*/*",
+                "https://*/*"
+            ],
+            "js": [
+                "dist/content.bundle.js"
+            ]
+        }
+    ],
+    "icons": {
+        "48": "images/icon.png"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "images/icon.png"
+    },
+    "host_permissions": [
+        "http://*/*",
+        "https://*/*"
+    ]
+}

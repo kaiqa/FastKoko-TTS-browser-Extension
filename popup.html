@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUDIO TTS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 10px;
+            background-color: #2c2c2c;
+            color: white;
+            width: 200px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 18px;
+            color: white;
+            margin-bottom: 20px;
+            background-color: #333;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        label {
+            display: block;
+            margin: 8px 0 4px;
+            font-size: 12px;
+        }
+
+        input[type="text"],
+        select {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            background-color: #f0f0f0;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        .coffee-button {
+            margin-top: 10px;
+            background-color: #ff9800;
+        }
+
+        .coffee-button:hover {
+            background-color: #e68900;
+        }
+
+        input[type="range"] {
+            width: 100%;
+            margin-bottom: 12px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>AUDIO TTS</h1>
+
+    <label for="ipAddress">IP Address:</label>
+    <input type="text" id="ipAddress" placeholder="100.114.83.72">
+
+    <label for="port">Port:</label>
+    <input type="text" id="port" placeholder="8880">
+
+    <input type="text" id="characterVoice" placeholder="female_01.wav">
+
+    <label for="language">Language:</label>
+    <select id="language" name="language" required>
+        <option value="en" selected>English</option>
+        <option value="es">Spanish</option>
+        <option value="de">German</option>
+        <option value="nl">Dutch</option>
+        <option value="fr">French</option>
+        <option value="it">Italian</option>
+        <option value="pt">Portuguese</option>
+        <option value="cs">Czech</option>
+        <option value="pl">Polish</option>
+        <option value="ru">Russian</option>
+        <option value="ar">Arabic</option>
+        <option value="zh-cn">Chinese</option>
+        <option value="hu">Hungarian</option>
+        <option value="hi">Hindi</option>
+        <option value="ja">Japanese</option>
+        <option value="ko">Korean</option>
+        <option value="tr">Turkish</option>
+    </select>
+
+    <label for="speed">Speed: <span id="speedValue">1.0</span>x</label>
+    <input type="range" id="speed" min="0.25" max="4.0" step="0.1" value="1.0">
+
+    <button id="save">Save</button>
+
+    <!-- Buy Me a Coffee button -->
+    <button id="buyCoffee" class="coffee-button">Buy me a coffee</button>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
